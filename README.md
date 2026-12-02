@@ -16,6 +16,7 @@ The lab instructions are Microsoft's: [MicrosoftLearning/AZ-104-MicrosoftAzureAd
 | [extra](extra-lock-test/) | ReadOnly vs. Delete lock, side by side | done |
 | [03](lab03-arm-bicep/) | ARM templates, PowerShell, CLI, Bicep | done |
 | [04](lab04-virtual-networking/) | VNets, subnets, NSGs, ASGs, DNS | done |
+| [extra](extra-nsg-asg-practice/) | NSG and ASG practice, built and broken from the CLI | done |
 | 05 | Intersite connectivity | next |
 | 06 | Traffic management | |
 | 07 | Storage | |
@@ -34,6 +35,7 @@ The lab instructions are Microsoft's: [MicrosoftLearning/AZ-104-MicrosoftAzureAd
 - ARM templates and Bicep
 - Virtual networks, subnets, NSGs, application security groups
 - Azure DNS, public and private zones
+- Network Watcher: IP flow verify, effective security rules
 - Cost Management budgets
 
 ## Notes
