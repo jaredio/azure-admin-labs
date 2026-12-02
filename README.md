@@ -15,8 +15,8 @@ The lab instructions are Microsoft's: [MicrosoftLearning/AZ-104-MicrosoftAzureAd
 | [02b](lab02b-policy-locks/) | Tags, Azure Policy, resource locks | done |
 | [extra](extra-lock-test/) | ReadOnly vs. Delete lock, side by side | done |
 | [03](lab03-arm-bicep/) | ARM templates, PowerShell, CLI, Bicep | done |
-| 04 | Virtual networking | next |
-| 05 | Intersite connectivity | |
+| [04](lab04-virtual-networking/) | VNets, subnets, NSGs, ASGs, DNS | done |
+| 05 | Intersite connectivity | next |
 | 06 | Traffic management | |
 | 07 | Storage | |
 | 08 | Virtual machines | |
@@ -26,12 +26,14 @@ The lab instructions are Microsoft's: [MicrosoftLearning/AZ-104-MicrosoftAzureAd
 
 ## Things I've used so far
 
-- Azure portal, Cloud Shell (PowerShell and Bash)
+- Azure portal, Cloud Shell (PowerShell and Bash), Azure CLI on my Mac
 - Microsoft Entra ID: users, B2B guests, security groups
 - Azure RBAC: built-in roles, custom roles, scope and inheritance
 - Azure Policy: Deny, Modify, remediation tasks, managed identities
 - Resource locks
 - ARM templates and Bicep
+- Virtual networks, subnets, NSGs, application security groups
+- Azure DNS, public and private zones
 - Cost Management budgets
 
 ## Notes
@@ -41,4 +43,4 @@ The lab instructions are Microsoft's: [MicrosoftLearning/AZ-104-MicrosoftAzureAd
 
 ## Cost
 
-I set a $10/month budget alert before starting. Labs 01 through 03 cost basically nothing because I deleted every resource group when I finished.
+I set a $10/month budget alert before starting. Labs 01 through 04 cost basically nothing because I deleted every resource group when I finished.

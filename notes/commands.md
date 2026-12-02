@@ -37,6 +37,23 @@ az group list --output table
 az disk list --resource-group <rg> --output table
 ```
 
+## Azure CLI on my Mac
+
+```bash
+brew install azure-cli
+az login
+az account show --output table
+```
+
+I tried PowerShell locally too and gave up. `Connect-AzAccount` kept failing on macOS, even with `-DeviceCode`. Cloud Shell is fine for PowerShell.
+
+## DNS
+
+```bash
+nslookup www.example.com ns1-01.azure-dns.com   # ask Azure's name server directly
+az network dns record-set a list --resource-group <rg> --zone-name <zone> --output table
+```
+
 ## Cleaning up
 
 ```powershell
